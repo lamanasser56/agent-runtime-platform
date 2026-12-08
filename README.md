@@ -1,8 +1,12 @@
-# Secure AI Agent Platform (archived)
-
-> **Status: archived, November 2026.** The cloud cluster is deleted and nothing here is running. The code, the docs and the recorded evidence stay as a portfolio record.
+# Secure AI Agent Platform
 
 A private platform on Google Kubernetes Engine where AI agents run in separate, locked-down spaces. Each agent can reach only what it is allowed to reach: no internet, its own data rows only, personal data masked before it reaches a model, and changes only after the owner approves them.
+
+**Built by me, from scratch,** October to November 2026, over 360 commits.
+
+**Stack:** Google Kubernetes Engine · Python · PostgreSQL row-level security · LiteLLM model gateway · Google Managed Prometheus
+
+> **Status: archived, November 2026.** The cloud cluster is deleted and nothing here is running. The code, the docs and the recorded evidence stay as a portfolio record. [Why it is archived](#why-it-is-archived).
 
 ![From the story video: one commit bound to seven container images, every one stamped for a rebuild](docs/images/hook.gif)
 
